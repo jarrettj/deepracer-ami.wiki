@@ -19,7 +19,7 @@ A prerequisite to launching EC2 servers in AWS is an SSH key-pair. Checkout http
 [[https://github.com/jarrettj/deepracer-ami/blob/master/images/Screenshot 2019-08-05 5.png]]
 
 
-**For cost efficiency I'm using the older g2 class instead:**
+**For cost efficiency use the older g2 class instead:**
 [[https://github.com/jarrettj/deepracer-ami/blob/master/images/Screenshot 2019-08-05 6.png]]
 
 
